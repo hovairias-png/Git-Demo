@@ -1,2 +1,3 @@
 # Git-Demo
-my first repository
+My first repository
+Author: Hovairias Sana
